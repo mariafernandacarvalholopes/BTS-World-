@@ -1,6 +1,7 @@
 
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -57,9 +58,40 @@
             border-radius: 15px;
         }
 
+        .apresentacao {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            margin-bottom: 35px;
+        }
+
+        .apresentacao img {
+            width: 220px;
+            max-width: 220px;
+            height: auto;
+            display: block;
+            margin: 0;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(106, 13, 173, 0.25);
+        }
+
+        .texto-apresentacao {
+            flex: 1;
+        }
+
+        .texto-apresentacao p {
+            line-height: 1.8;
+            text-align: justify;
+        }
+
         p {
             line-height: 1.8;
             text-align: justify;
+        }
+
+        .artigo-autor {
+            font-weight: bold;
+            color: #6a0dad;
         }
 
         ul {
@@ -72,6 +104,70 @@
             border-radius: 10px;
         }
 
+        button {
+            background-color: #6a0dad;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 10px;
+            font-size: 18px;
+            cursor: pointer;
+            margin: 5px;
+        }
+
+        button:hover {
+            background-color: #8a2be2;
+        }
+
+        /* Estilo do novo post */
+        .post-playlist {
+            background-color: #faf5ff;
+            border: 2px solid #d8b4f8;
+            border-radius: 18px;
+            padding: 25px;
+            margin-top: 40px;
+            box-shadow: 0 4px 12px rgba(106, 13, 173, 0.12);
+        }
+
+        .post-playlist h2 {
+            text-align: center;
+            border-bottom: none;
+            font-size: 28px;
+        }
+
+        .imagem-playlist {
+            width: 100%;
+            max-width: 650px;
+            border-radius: 18px;
+            margin: 20px auto;
+        }
+
+        .musicas {
+            background-color: white;
+            padding: 20px;
+            border-radius: 12px;
+            margin-top: 20px;
+        }
+
+        .musicas ol {
+            line-height: 2.5;
+            padding-left: 25px;
+        }
+
+        .mensagem-army {
+            background-color: #ead7fa;
+            border-left: 6px solid #6a0dad;
+            padding: 18px;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+
+        .assinatura {
+            text-align: right;
+            color: #6a0dad;
+            font-weight: bold;
+        }
+
         footer {
             background-color: #6a0dad;
             color: white;
@@ -80,6 +176,25 @@
             max-width: 920px;
             margin: 20px auto;
             border-radius: 12px;
+        }
+
+        @media (max-width: 600px) {
+            .apresentacao {
+                flex-direction: column;
+            }
+
+            .apresentacao img {
+                width: 100%;
+                max-width: 100%;
+            }
+
+            main {
+                padding: 20px;
+            }
+
+            .post-playlist {
+                padding: 15px;
+            }
         }
     </style>
 </head>
@@ -94,102 +209,232 @@
 
     <main>
 
-        <h2>Conheça o BTS</h2>
+        <!-- Primeiro conteúdo: apresentação do BTS -->
+        <article>
 
-        <img
-        src="https://commons.wikimedia.org/wiki/Special:FilePath/BTS_during_a_photoshoot_for_Korea_Dispatch_in_Las_Vegas,_May_2019_01.jpg"
-        alt="Fotografia dos sete integrantes do BTS juntos durante uma sessão de fotos em Las Vegas, em 2019.">
+            <div class="apresentacao">
 
-        <p>
-            O BTS é um grupo musical sul-coreano que conquistou
-            milhões de fãs ao redor do mundo. Conhecido também como
-            Bangtan Boys, o grupo estreou em 13 de junho de 2013
-            e se tornou um dos maiores nomes da música K-pop.
-        </p>
+                <img
+                    src="https://commons.wikimedia.org/wiki/Special:FilePath/BTS_during_a_photoshoot_for_Korea_Dispatch_in_Las_Vegas,_May_2019_01.jpg"
+                    alt="Os sete integrantes do BTS juntos em uma sessão de fotos.">
 
-        <p>
-            O grupo ficou conhecido por suas músicas, coreografias,
-            apresentações e mensagens sobre amor-próprio, amizade,
-            sonhos, juventude e superação. Suas canções conseguem
-            transmitir sentimentos e criar uma conexão especial
-            com pessoas de diferentes países.
-        </p>
+                <div class="texto-apresentacao">
 
-        <h2>Os sete integrantes</h2>
+                    <h2>Conheça o BTS</h2>
 
-        <p>
-            O BTS é formado por sete integrantes, cada um com
-            sua personalidade, talento e contribuição para o grupo.
-        </p>
+                    <p class="artigo-autor">Por: ARMY 💜</p>
 
-        <ul>
-            <li><strong>RM:</strong> líder e rapper do grupo.</li>
-            <li><strong>Jin:</strong> vocalista.</li>
-            <li><strong>SUGA:</strong> rapper e produtor musical.</li>
-            <li><strong>J-Hope:</strong> rapper e dançarino.</li>
-            <li><strong>Jimin:</strong> vocalista e dançarino.</li>
-            <li><strong>V:</strong> vocalista.</li>
-            <li><strong>Jungkook:</strong> vocalista e dançarino.</li>
-        </ul>
+                    <p>
+                        O BTS é um grupo musical sul-coreano que conquistou
+                        milhões de fãs ao redor do mundo. Conhecido também como
+                        Bangtan Boys, o grupo estreou em 13 de junho de 2013
+                        e se tornou um dos maiores nomes da música K-pop.
+                    </p>
 
-        <h2>Músicas famosas</h2>
+                    <p>
+                        O grupo ficou conhecido por suas músicas, coreografias,
+                        apresentações e mensagens sobre amor-próprio, amizade,
+                        sonhos, juventude e superação. Suas canções conseguem
+                        transmitir sentimentos e criar uma conexão especial
+                        com pessoas de diferentes países.
+                    </p>
 
-        <p>
-            Ao longo da carreira, o BTS lançou diversas músicas
-            que conquistaram o público internacional. Algumas
-            das mais conhecidas são:
-        </p>
+                    <button>💜 <span>0</span></button>
+                    <button>👍 <span>0</span></button>
+                    <button>⭐ <span>0</span></button>
+                    <button>🔥 <span>0</span></button>
+                    <button>😂 <span>0</span></button>
+                    <button>👏 <span>0</span></button>
 
-        <ul>
-            <li>Dynamite</li>
-            <li>Butter</li>
-            <li>Boy With Luv</li>
-            <li>Permission to Dance</li>
-            <li>Spring Day</li>
-            <li>Fake Love</li>
-        </ul>
+                </div>
+            </div>
 
-        <h2>O que significa ARMY?</h2>
+        </article>
 
-        <p>
-            ARMY é o nome oficial dado aos fãs do BTS.
-            Essa comunidade reúne pessoas de diferentes lugares
-            do mundo que compartilham o carinho e a admiração
-            pelo grupo.
-        </p>
+        <article>
 
-        <p>
-            Os fãs apoiam os integrantes, acompanham seus projetos,
-            divulgam suas músicas e participam de várias ações
-            relacionadas ao BTS.
-        </p>
-
-        <div class="destaque">
-            <h3>💜 Uma mensagem especial</h3>
+            <h2>Os sete integrantes</h2>
 
             <p>
-                O BTS representa muito mais do que música.
-                Suas canções mostram a importância de acreditar
-                em si mesmo, valorizar as amizades e nunca desistir
-                dos próprios sonhos.
+                O BTS é formado por sete integrantes, cada um com
+                sua personalidade, talento e contribuição para o grupo.
             </p>
-        </div>
 
-        <h2>Curiosidades sobre o BTS</h2>
+            <ul>
+                <li><strong>RM:</strong> líder e rapper do grupo.</li>
+                <li><strong>Jin:</strong> vocalista.</li>
+                <li><strong>SUGA:</strong> rapper e produtor musical.</li>
+                <li><strong>J-Hope:</strong> rapper e dançarino.</li>
+                <li><strong>Jimin:</strong> vocalista e dançarino.</li>
+                <li><strong>V:</strong> vocalista.</li>
+                <li><strong>Jungkook:</strong> vocalista e dançarino.</li>
+            </ul>
 
-        <ul>
-            <li>O grupo é originário da Coreia do Sul.</li>
-            <li>Possui sete integrantes.</li>
-            <li>Seu fandom oficial se chama ARMY.</li>
-            <li>Suas músicas misturam diferentes estilos musicais.</li>
-            <li>O grupo conquistou fãs em diversos países.</li>
-        </ul>
+            <h2>Músicas famosas</h2>
+
+            <p>
+                Ao longo da carreira, o BTS lançou diversas músicas
+                que conquistaram o público internacional. Algumas
+                das mais conhecidas são:
+            </p>
+
+            <ul>
+                <li>Dynamite</li>
+                <li>Butter</li>
+                <li>Boy With Luv</li>
+                <li>Permission to Dance</li>
+                <li>Spring Day</li>
+                <li>Fake Love</li>
+            </ul>
+
+            <h2>O que significa ARMY?</h2>
+
+            <p>
+                ARMY é o nome oficial dado aos fãs do BTS.
+                Essa comunidade reúne pessoas de diferentes lugares
+                do mundo que compartilham o carinho e a admiração
+                pelo grupo.
+            </p>
+
+            <p>
+                Os fãs apoiam os integrantes, acompanham seus projetos,
+                divulgam suas músicas e participam de várias ações
+                relacionadas ao BTS.
+            </p>
+
+            <div class="destaque">
+
+                <h3>💜 Uma mensagem especial</h3>
+
+                <p>
+                    O BTS representa muito mais do que música.
+                    Suas canções mostram a importância de acreditar
+                    em si mesmo, valorizar as amizades e nunca desistir
+                    dos próprios sonhos.
+                </p>
+
+            </div>
+
+            <h2>Curiosidades sobre o BTS</h2>
+
+            <ul>
+                <li>O grupo é originário da Coreia do Sul.</li>
+                <li>Possui sete integrantes.</li>
+                <li>Seu fandom oficial se chama ARMY.</li>
+                <li>Suas músicas misturam diferentes estilos musicais.</li>
+                <li>O grupo conquistou fãs em diversos países.</li>
+            </ul>
+
+        </article>
+
+        <!-- NOVO POST: estrutura diferente dos anteriores -->
+        <article class="post-playlist">
+
+            <h2>🎧 Playlist especial do ARMY 💜</h2>
+
+            <p class="artigo-autor">Por: Uma fã apaixonada pelo BTS</p>
+
+            <p>
+                Todo fã tem aquelas músicas que nunca se cansa de ouvir!
+                Por isso, preparei uma playlist especial com algumas
+                canções incríveis do BTS. Cada música tem seu próprio
+                significado e pode deixar nosso dia muito mais feliz.
+            </p>
+
+            <img
+                class="imagem-playlist"
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/BTS_during_a_photoshoot_for_Korea_Dispatch_in_Las_Vegas,_May_2019_01.jpg"
+                alt="Os integrantes do BTS reunidos.">
+
+            <div class="musicas">
+
+                <h3>💜 Minha seleção de músicas</h3>
+
+                <ol>
+                    <li><strong>Spring Day:</strong> uma música emocionante sobre saudade e esperança.</li>
+                    <li><strong>Dynamite:</strong> uma canção animada para levantar o astral.</li>
+                    <li><strong>Butter:</strong> uma música divertida e cheia de energia.</li>
+                    <li><strong>Boy With Luv:</strong> uma música alegre sobre carinho e amor.</li>
+                    <li><strong>Life Goes On:</strong> uma mensagem sobre continuar seguindo em frente.</li>
+                    <li><strong>Permission to Dance:</strong> uma música que celebra a alegria e a liberdade.</li>
+                </ol>
+
+            </div>
+
+            <div class="mensagem-army">
+
+                <h3>💌 Um recado para o ARMY</h3>
+
+                <p>
+                    Não importa de onde você seja ou há quanto tempo
+                    acompanha o BTS. Fazer parte dessa comunidade é
+                    compartilhar música, carinho, respeito e momentos
+                    especiais. Que nunca faltem motivos para sorrir
+                    e acreditar nos seus sonhos!
+                </p>
+
+                <p class="assinatura">
+                    Com carinho, BTS World 💜
+                </p>
+
+            </div>
+
+            <p>
+                Gostou dessa playlist? Deixe sua reação!
+            </p>
+
+            <button>💜 <span>0</span></button>
+            <button>👍 <span>0</span></button>
+            <button>⭐ <span>0</span></button>
+
+        </article>
 
     </main>
 
     <footer>
         <p>BTS World 💜 Feito com carinho para o ARMY!</p>
     </footer>
+
+    <!-- JavaScript: permite curtir e descurtir cada botão -->
+
+    <script>
+
+        // Seleciona todos os botões da página.
+        const botoes = document.querySelectorAll("button");
+
+        // Percorre todos os botões.
+        botoes.forEach(function(botao) {
+
+            // Começa indicando que o botão ainda não foi curtido.
+            let curtiu = false;
+
+            // Adiciona o evento de clique.
+            botao.addEventListener("click", botaoClicado);
+
+            function botaoClicado() {
+
+                // Encontra o contador do botão clicado.
+                let texto = botao.querySelector("span");
+
+                // Se ainda não curtiu, aumenta o contador.
+                if (curtiu === false) {
+
+                    texto.textContent++;
+                    curtiu = true;
+
+                } else {
+
+                    // Se já curtiu, diminui o contador.
+                    texto.textContent--;
+                    curtiu = false;
+
+                }
+
+            }
+
+        });
+
+    </script>
 
 </body>
 </html>
